@@ -1,0 +1,12 @@
+{
+    "name": "icons",
+    "files": 5,
+    "devices": {
+        "Computadora": "computer.png",
+        "Dispositivo Movil": "mobile.png",
+        "Consola": "console.png",
+        "Navegador": "web.png",
+        "Desconocido": "unknow.png"
+    },
+    "creator": "ElmichiYT"
+}

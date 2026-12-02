@@ -1,5 +1,0 @@
-newfile computer.png
-newfile mobile.png
-newfile console.png
-newfile web.png
-newfile unknow.png
