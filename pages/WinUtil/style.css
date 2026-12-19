@@ -1,0 +1,27 @@
+@import url(../../cdn/fonts/file.css);
+body {
+    background: #334;
+    color: white;
+    margin: 0;
+    padding: 0;
+    font-family: 'Inter';
+}
+
+.header h1 { margin-top: 4px; margin-bottom: 0; }
+.header a { color: white; text-decoration: none; border-bottom: 2px dotted currentColor; margin: 0 8px; }
+.header a:hover { color: #aaa; }
+.header {
+    background:#445;border:2px solid currentColor;width:75%;margin:0 auto;
+    border-radius:8px;padding:0 16px;margin-top:16px;text-align:center;
+}
+
+.content {
+    width: 95%;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.link { color: white; text-decoration: none; border-bottom: 2px dotted currentColor; }
+.link:hover { color: #aaa; }
+.dl-btn { background: #09f; color: white; text-decoration: none; padding: 8px 16px; border-radius: 1cm; }
+.dl-btn:hover { background: #05a; }
